@@ -1,0 +1,81 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: left;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 5px 0 15px;
+    font-size: 1.2em;
+    color: #555;
+}
+
+/* Navigation */
+nav a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #0066ff;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;   /* 照片和文字垂直居中 */
+    margin: 20px;
+}
+
+.text {
+    width: 70%;
+}
+
+/* Profile Photo */
+.profile-img {
+    width: 25%;
+    text-align: center;
+}
+
+.profile-img img {
+    width: 200px;          /* 放大头像 */
+    height: 200px;
+    border-radius: 50%;    /* 圆形 */
+    object-fit: cover;     /* 照片裁剪，保持比例 */
+    display: block;
+    margin: 0 auto;
+    border: 3px solid #ddd; /* 浅灰边框 */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* 阴影 */
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    margin-top: 20px;
+    border-top: 2px solid #ddd;
+    font-size: 0.9em;
+    background: #f9f9f9;
+}
+
+footer b {
+    margin-right: 5px;
+}
